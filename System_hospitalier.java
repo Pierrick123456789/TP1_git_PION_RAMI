@@ -33,12 +33,12 @@ public class System_hospitalier {
         System.out.println(comparaisonDonnees);
     }
 
-    private String analyserRequete(Requête requête) {
+    private String analyserRequete(Requête requête) { // cette methode analyse les symptomes du patient pour determiner la nature de sa demande.
         
         return "requête analysée";
     }
 
-    private String comparerDonnes() {
+    private String comparerDonnes() {// cette methode compare la requete actuelle avec l'historique  des requetes stockées dans listRequetes.
         
         return "Cluster trouvé";
     }
