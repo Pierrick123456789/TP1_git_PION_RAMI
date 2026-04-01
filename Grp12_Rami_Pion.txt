@@ -1,1 +1,2 @@
 Rami Rayyan et Pion Pierrick 
+on a cree une branche mon fichier grace a la commande git branche puis on a basculer de master a mon_fichier grace a la commande git checkout mon_fichier puis on ajoute notre fichier texte du debut dans notre branche grace a git add puis on modifie cette branche avec la commande git commit -m  
